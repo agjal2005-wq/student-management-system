@@ -1,0 +1,15 @@
+# Executables
+*.exe
+*.out
+*.o
+*.obj
+a.out
+sms
+
+# IDE/Editor specific files
+.vscode/
+.idea/
+
+# Operating System generated files
+.DS_Store
+Thumbs.db
